@@ -21,7 +21,7 @@ I am building my tech foundation from the ground up, starting with the essential
 
 Below are my practical labs and simulations. Click on each folder to read the detailed documentation:
 
-* 📁 **[Home Network Simulation (Cisco Packet Tracer)](./simulacao-redes/)**
+* 📁 **[Home Network Simulation (Cisco Packet Tracer)]([./simulacao-redes/](https://github.com/DiandraSB/cybersecurity/tree/f03ee0983b0f9dde676bc747dabeb27159e17873/Home%20Network%20Simulation))**
   * *Description:* My very first networking simulation! Configuring a basic home network infrastructure from scratch, including a wireless router, DHCP services, and WPA2 security.
 * 📁 **[Next Project Name](./project-folder/)**
   * *Description:* (Description of the next activity will be added here).
