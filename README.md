@@ -6,9 +6,9 @@ This space is dedicated to documenting my learning journey, tools, and hands-on 
 ---
 
 ## 👩‍💻 About Me
-I hold a degree in **Chemical Engineering**, am affiliated with **UNICAMP**, and I am currently transitioning my career into the technology sector, specifically **Cybersecurity**. 
+I hold a degree in **Chemical Engineering** from **UNICAMP**, and I am currently transitioning my career into the technology sector, specifically **Cybersecurity**. 
 
-I am building my tech foundation from the ground up, starting with the essentials of computer networks. Coming from an industrial and process-oriented background, I have a strong analytical mindset, experience with structured project management, and a deep interest in how technology integrates with physical operations. I am particularly curious about exploring:
+Coming from an industrial and process-oriented background, I have a strong analytical mindset, experience with structured project management, and a deep interest in how technology integrates with physical operations. I am particularly curious about exploring:
 * The intersection of Operational Technology (OT) and Cybersecurity.
 * Industrial IoT (IIoT) solutions, such as LoRaWAN networks.
 * Data-driven decision-making and process automation using Python.
